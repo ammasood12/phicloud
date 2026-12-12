@@ -234,7 +234,7 @@ const websiteLinks = {
         default: 'https://github.com/hiddify/hiddify-app/releases/latest'
     },
     tiktok: {
-        default: 'https://apkw.ru/en/download/tik-tok-mod/#downloadblock'
+        default: 'https://t.me/TikTokModCloud'
     },
     tiktok2: {
         default: 'https://github.com/namecallfilter/tiktokmodcloud/releases/latest'
@@ -352,7 +352,7 @@ const downloadLinks = {
 
     tiktok: {
         other: {
-            default: 'https://fylio.com/d/2d97b162-9797-43fc-bca7-684b5074f848'
+            default: 'https://dl.tiktokmodcloud.com/latest.apk'
         }
     },
 
