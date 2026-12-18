@@ -3656,7 +3656,21 @@
 								: device === 'ios' 
 									? `Search <b>${config.name}</b> on AppStore or Tap on <b>Download</b> button` 
 									: `Tap <b>Download</b> button to download installation file`}
-						</div>	
+						</div>
+						${['clashmi', 'hiddify', 'flclash', 'clashmeta', 'clashverge'].includes(app) ? `
+							<div class="notice-box">
+								<i class="fa-solid fa-circle-info"></i>
+									<b>Already have the app?</b> confirm the latest version
+									<br><i style="color:inherit"> 
+									${app === 'clashmi' ? `Check: App → About → version `
+											: app === 'hiddify' ? `Check: App → Settings → About → version `
+												: app === 'flclash' ? `Check: App → Tools → About → version `
+													: app === 'clashmeta' ? `Check: App → About → version `
+														: app === 'clashverge' ? `Check: App → Settings → Verge version `
+														: 'Other'}
+									(Latest: v${config.app_version})</i>
+							</div>`
+							: ``}
 						${device === 'ios' ? `
 						<div class="alert-box">
 								<i class="fa-solid fa-triangle-exclamation"></i>
